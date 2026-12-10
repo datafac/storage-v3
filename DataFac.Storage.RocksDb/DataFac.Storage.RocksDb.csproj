@@ -38,7 +38,7 @@
 		</PackageReference>
 		<PackageReference Include="RocksDB" Version="11.14.0.8969" />
 		<PackageReference Include="System.Memory" Version="4.6.3" />
-		<PackageReference Include="System.Threading.Channels" Version="11.0.0" />
+		<PackageReference Include="System.Threading.Channels" Version="11.0.1" />
 		<PackageReference Include="System.Threading.Tasks.Extensions" Version="4.6.3" />
 	</ItemGroup>
 
