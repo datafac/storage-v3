@@ -20,8 +20,8 @@
 			<PrivateAssets>all</PrivateAssets>
 			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
-		<PackageReference Include="DataFac.Compression" Version="1.2.8" />
-		<PackageReference Include="DataFac.Hashing" Version="1.2.8" />
+		<PackageReference Include="DataFac.Compression" Version="1.2.10" />
+		<PackageReference Include="DataFac.Hashing" Version="1.2.10" />
 		<PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
 		<PackageReference Include="PublicApiGenerator" Version="11.5.4" />
 		<PackageReference Include="RocksDB" Version="11.14.0.9882" />
